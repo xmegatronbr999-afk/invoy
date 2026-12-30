@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Invoy" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/icon-512.png" />
+    <title>Invoy — Simulador de Vida 3D</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="engine-canvas"></canvas>
+      <div id="ui-root"></div>
+
+      <!-- Loading overlay (technical bootstrap) -->
+      <div id="loading" class="loading" role="status" aria-live="polite">
+        <div class="loading__spinner"></div>
+        <div class="loading__text">Inicializando motor gráfico…</div>
+        <div class="loading__detail" id="loading-detail"></div>
+      </div>
+
+      <!-- Portrait / wrong-orientation hint -->
+      <div id="orientation-warning" class="orientation-warning" hidden>
+        <div class="orientation-warning__icon">⟳</div>
+        <div class="orientation-warning__text">Gire o dispositivo para a orientação horizontal</div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
