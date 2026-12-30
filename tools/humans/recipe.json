@@ -1,0 +1,72 @@
+{
+  "source": {
+    "project": "MakeHuman Community hm08",
+    "license": "CC0-1.0",
+    "baseObj": "3dobjs/base.obj",
+    "scaleToMeters": 0.1,
+    "upstream": "https://github.com/makehumancommunity/makehuman"
+  },
+  "variants": {
+    "male": {
+      "label": "Masculino",
+      "macro": {
+        "race": { "caucasian": 1.0, "asian": 0.0, "african": 0.0 },
+        "gender": 1.0,
+        "age": 0.5,
+        "muscle": 0.6,
+        "weight": 0.45,
+        "height": 0.5,
+        "bodyproportions": 0.75,
+        "breastsize": 0.5,
+        "breastfirmness": 0.5
+      },
+      "details": [
+        { "file": "torso/torso-muscle-pectoral-incr.target", "weight": 0.18 },
+        { "file": "torso/torso-vshape-incr.target", "weight": 0.15 },
+        { "file": "chin/chin-prominent-incr.target", "weight": 0.12 },
+        { "file": "nose/nose-scale-depth-incr.target", "weight": 0.08 },
+        { "file": "bodyshapes/bodyshapes-elvs-man-trapezoid.target", "weight": 0.12 }
+      ],
+      "textures": {
+        "diffuse": "young_caucasian_male_diffuse.png",
+        "normal": "Aksel_Skin_NRM.png",
+        "normalScale": 0.55,
+        "eye": "eye_brown.ktx2",
+        "roughness": 0.58
+      }
+    },
+    "female": {
+      "label": "Feminino",
+      "macro": {
+        "race": { "caucasian": 1.0, "asian": 0.0, "african": 0.0 },
+        "gender": 0.0,
+        "age": 0.5,
+        "muscle": 0.45,
+        "weight": 0.5,
+        "height": 0.5,
+        "bodyproportions": 0.65,
+        "breastsize": 0.65,
+        "breastfirmness": 0.55
+      },
+      "details": [
+        { "file": "chin/chin-bones-decr.target", "weight": 0.12 },
+        { "file": "nose/nose-scale-horiz-decr.target", "weight": 0.08 },
+        { "file": "mouth/mouth-lowerlip-volume-incr.target", "weight": 0.1 },
+        { "file": "bodyshapes/bodyshapes-elvs-fem-neat-hourglass.target", "weight": 0.15 }
+      ],
+      "textures": {
+        "diffuse": "young_caucasian_female_diffuse.png",
+        "normal": "orkMeshNORMAL.png",
+        "normalScale": 0.45,
+        "eye": "eye_brown.ktx2",
+        "roughness": 0.55
+      }
+    }
+  },
+  "lods": [
+    { "name": "LOD0", "targetTris": 26756, "usage": "ultra/high close-up" },
+    { "name": "LOD1", "targetTris": 13000, "usage": "medium / mid distance" },
+    { "name": "LOD2", "targetTris": 6500, "usage": "low / far" },
+    { "name": "LOD3", "targetTris": 3200, "usage": "background / very far" }
+  ]
+}
