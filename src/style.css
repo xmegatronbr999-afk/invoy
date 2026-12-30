@@ -272,6 +272,7 @@ body {
 }
 
 #diag-toggle {
+  position: absolute;
   bottom: 10px;
   right: 10px;
   font-family: var(--font);
@@ -346,4 +347,71 @@ body {
     bottom: calc(22px + env(safe-area-inset-bottom));
     left: calc(22px + env(safe-area-inset-left));
   }
+}
+
+/* ---------- ETAPA 02: character inspection ---------- */
+#inspection-panel {
+  top: 132px;
+  left: 10px;
+  width: min(286px, calc(100vw - 20px));
+  max-height: calc(100vh - 160px);
+  overflow-y: auto;
+  z-index: 12;
+  font-family: var(--font);
+}
+#inspection-panel .panel__title { color: var(--text); text-transform: none; letter-spacing: .02em; }
+.inspection-status {
+  min-height: 30px;
+  margin: 4px 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+.inspection-status--error { color: var(--bad); }
+.inspection-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.inspection-row button {
+  flex: 1 1 auto;
+  min-height: 34px;
+  padding: 6px 8px;
+  border: 1px solid var(--panel-border);
+  border-radius: 7px;
+  background: rgba(255,255,255,.04);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 11px;
+}
+.inspection-row button:hover:not(:disabled) { border-color: var(--accent); }
+.inspection-row button.active { background: var(--accent); color: #04201c; border-color: var(--accent); }
+.inspection-row button:disabled { cursor: wait; opacity: .55; }
+.inspection-views button, .inspection-toggles button { flex-basis: 30%; }
+.inspection-audit {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--panel-border);
+  color: var(--text);
+  font: 10px/1.55 var(--mono);
+  white-space: pre-line;
+}
+.inspection-note { margin-top: 10px; color: var(--muted); font-size: 11px; line-height: 1.4; }
+
+@media (max-width: 700px), (max-height: 560px) {
+  #inspection-panel {
+    top: auto;
+    bottom: 54px;
+    left: 8px;
+    width: min(270px, calc(100vw - 16px));
+    max-height: 48vh;
+    padding: 8px;
+  }
+  .inspection-audit { font-size: 9px; }
+  .inspection-note { display: none; }
+  #hud-perf { top: 8px; left: 8px; min-width: 145px; font-size: 9px; }
+  #hud-quality { top: 8px; right: 8px; }
+  #hud-quality .qbuttons { flex-wrap: wrap; justify-content: flex-end; max-width: 190px; }
+  #diag-toggle { right: 8px; bottom: 8px; }
+  #hint { top: auto; bottom: 14px; max-width: 280px; font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }

@@ -24,3 +24,6 @@ coverage/
 .env
 .env.*
 !.env.example
+
+# Local CC0 source cache; final runtime assets are written to public/assets.
+tools/cache/

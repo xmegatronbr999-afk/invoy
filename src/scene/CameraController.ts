@@ -17,8 +17,8 @@ export class CameraController {
   private desired = { radius: 8, phi: degToRad(55), theta: degToRad(35) };
   private current = { radius: 8, phi: degToRad(55), theta: degToRad(35) };
 
-  private readonly minRadius = 2.5;
-  private readonly maxRadius = 28;
+  private minRadius = 2.5;
+  private maxRadius = 28;
   private readonly minPhi = degToRad(8);
   private readonly maxPhi = degToRad(85);
 
@@ -46,6 +46,25 @@ export class CameraController {
 
   setTarget(pos: THREE.Vector3): void {
     this.target.copy(pos);
+  }
+
+  /** Adjust zoom limits for close-up inspection without affecting other scenes. */
+  setZoomLimits(minRadius: number, maxRadius: number): void {
+    if (!Number.isFinite(minRadius) || !Number.isFinite(maxRadius) || minRadius <= 0 || maxRadius < minRadius) {
+      throw new Error('Limites de zoom inválidos.');
+    }
+    this.minRadius = minRadius;
+    this.maxRadius = maxRadius;
+    this.desired.radius = clamp(this.desired.radius, minRadius, maxRadius);
+    this.current.radius = clamp(this.current.radius, minRadius, maxRadius);
+  }
+
+  /** Set a damped orbit preset. Angles are radians, matching rotate/zoom. */
+  setView(view: { radius?: number; phi?: number; theta?: number; target?: THREE.Vector3 }): void {
+    if (view.radius !== undefined) this.desired.radius = clamp(view.radius, this.minRadius, this.maxRadius);
+    if (view.phi !== undefined) this.desired.phi = clamp(view.phi, this.minPhi, this.maxPhi);
+    if (view.theta !== undefined) this.desired.theta = view.theta;
+    if (view.target) this.setTarget(view.target);
   }
 
   rotate(dx: number, dy: number): void {

@@ -1,0 +1,1405 @@
+{
+  "schema": 1,
+  "generatedBy": "tools/humans/export-humans.mjs",
+  "source": {
+    "project": "MakeHuman Community hm08",
+    "license": "CC0-1.0",
+    "baseObj": "3dobjs/base.obj",
+    "scaleToMeters": 0.1,
+    "upstream": "https://github.com/makehumancommunity/makehuman"
+  },
+  "units": "meters",
+  "coordinateSystem": "+X character left, +Y up, +Z forward",
+  "vertexMap": "_MH_VERTEX_ID preserves the original source vertex index for every packed vertex",
+  "eyePolicy": "native MakeHuman low-poly eye OBJ and .mhclo binding; no procedural spheres",
+  "variants": [
+    {
+      "variant": "male",
+      "label": "Masculino",
+      "model": "assets/humans/models/male.glb",
+      "bytes": 2471340,
+      "groundOffsetY": 0.8180999999999999,
+      "lods": [
+        {
+          "lod": 0,
+          "name": "LOD0",
+          "targetTriangles": 26756,
+          "bodyVertices": 14517,
+          "bodyTriangles": 26756,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 26928,
+          "sourceVertices": 13380,
+          "protectedVertices": 0,
+          "simplification": null,
+          "sourceAudit": {
+            "sourceVertices": 13380,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.06648464442772467,
+            "topology": {
+              "faces": 13378,
+              "triangles": 26756,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.06648464442772467,
+          "topology": {
+            "faces": 13378,
+            "triangles": 26756,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "lod": 1,
+          "name": "LOD1",
+          "targetTriangles": 13000,
+          "bodyVertices": 6876,
+          "bodyTriangles": 12828,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 13000,
+          "sourceVertices": 6416,
+          "protectedVertices": 1629,
+          "simplification": {
+            "collapses": 6964,
+            "protectedVertices": 1629
+          },
+          "sourceAudit": {
+            "sourceVertices": 6416,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.06618476092332232,
+            "topology": {
+              "faces": 12828,
+              "triangles": 12828,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.06618476092332232,
+          "topology": {
+            "faces": 12828,
+            "triangles": 12828,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "lod": 2,
+          "name": "LOD2",
+          "targetTriangles": 6500,
+          "bodyVertices": 3463,
+          "bodyTriangles": 6328,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 6500,
+          "sourceVertices": 3166,
+          "protectedVertices": 477,
+          "simplification": {
+            "collapses": 10214,
+            "protectedVertices": 477
+          },
+          "sourceAudit": {
+            "sourceVertices": 3166,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.06468302513673564,
+            "topology": {
+              "faces": 6328,
+              "triangles": 6328,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.06468302513673564,
+          "topology": {
+            "faces": 6328,
+            "triangles": 6328,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "lod": 3,
+          "name": "LOD3",
+          "targetTriangles": 3200,
+          "bodyVertices": 1681,
+          "bodyTriangles": 3028,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 3200,
+          "sourceVertices": 1516,
+          "protectedVertices": 123,
+          "simplification": {
+            "collapses": 11864,
+            "protectedVertices": 123
+          },
+          "sourceAudit": {
+            "sourceVertices": 1516,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.06209863814677622,
+            "topology": {
+              "faces": 3028,
+              "triangles": 3028,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.06209863814677622,
+          "topology": {
+            "faces": 3028,
+            "triangles": 3028,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        }
+      ],
+      "targets": [
+        {
+          "file": "macrodetails/caucasian-male-young.target",
+          "weight": 1,
+          "vertices": 19150,
+          "required": false
+        },
+        {
+          "file": "macrodetails/universal-male-young-averagemuscle-minweight.target",
+          "weight": 0.07999999999999999,
+          "vertices": 6993,
+          "required": false
+        },
+        {
+          "file": "macrodetails/universal-male-young-averagemuscle-averageweight.target",
+          "weight": 0.7200000000000001,
+          "vertices": 0,
+          "required": false
+        },
+        {
+          "file": "macrodetails/universal-male-young-maxmuscle-minweight.target",
+          "weight": 0.01999999999999999,
+          "vertices": 7027,
+          "required": false
+        },
+        {
+          "file": "macrodetails/universal-male-young-maxmuscle-averageweight.target",
+          "weight": 0.17999999999999997,
+          "vertices": 6825,
+          "required": false
+        },
+        {
+          "file": "macrodetails/proportions/male-young-averagemuscle-minweight-idealproportions.target",
+          "weight": 0.039999999999999994,
+          "vertices": 9410,
+          "required": false
+        },
+        {
+          "file": "macrodetails/proportions/male-young-averagemuscle-averageweight-idealproportions.target",
+          "weight": 0.36000000000000004,
+          "vertices": 9354,
+          "required": false
+        },
+        {
+          "file": "macrodetails/proportions/male-young-maxmuscle-minweight-idealproportions.target",
+          "weight": 0.009999999999999995,
+          "vertices": 9177,
+          "required": false
+        },
+        {
+          "file": "macrodetails/proportions/male-young-maxmuscle-averageweight-idealproportions.target",
+          "weight": 0.08999999999999998,
+          "vertices": 9177,
+          "required": false
+        },
+        {
+          "file": "torso/torso-muscle-pectoral-incr.target",
+          "weight": 0.18,
+          "vertices": 839,
+          "required": true
+        },
+        {
+          "file": "torso/torso-vshape-incr.target",
+          "weight": 0.15,
+          "vertices": 6304,
+          "required": true
+        },
+        {
+          "file": "chin/chin-prominent-incr.target",
+          "weight": 0.12,
+          "vertices": 115,
+          "required": true
+        },
+        {
+          "file": "nose/nose-scale-depth-incr.target",
+          "weight": 0.08,
+          "vertices": 366,
+          "required": true
+        },
+        {
+          "file": "bodyshapes/bodyshapes-elvs-man-trapezoid.target",
+          "weight": 0.12,
+          "vertices": 3460,
+          "required": true
+        }
+      ],
+      "skippedTargets": [
+        {
+          "file": "macrodetails/height/male-young-averagemuscle-minweight-averageheight.target",
+          "weight": 0.07999999999999999,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/height/male-young-averagemuscle-averageweight-averageheight.target",
+          "weight": 0.7200000000000001,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/height/male-young-maxmuscle-minweight-averageheight.target",
+          "weight": 0.01999999999999999,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/height/male-young-maxmuscle-averageweight-averageheight.target",
+          "weight": 0.17999999999999997,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/proportions/male-young-averagemuscle-minweight-regularproportions.target",
+          "weight": 0.039999999999999994,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/proportions/male-young-averagemuscle-averageweight-regularproportions.target",
+          "weight": 0.36000000000000004,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/proportions/male-young-maxmuscle-minweight-regularproportions.target",
+          "weight": 0.009999999999999995,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/proportions/male-young-maxmuscle-averageweight-regularproportions.target",
+          "weight": 0.08999999999999998,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        }
+      ],
+      "eyeAudit": {
+        "source": "native MakeHuman low-poly OBJ + .mhclo proxy",
+        "vertices": 96,
+        "quads": 86,
+        "bindings": 96,
+        "sides": {
+          "L": 48,
+          "R": 48
+        },
+        "uv": {
+          "L": {
+            "u": [
+              0.4358,
+              0.9649
+            ],
+            "v": [
+              0.4362,
+              0.9716
+            ]
+          },
+          "R": {
+            "u": [
+              0.0276,
+              0.5566
+            ],
+            "v": [
+              0.0327,
+              0.5681
+            ]
+          }
+        },
+        "positionsFinite": true,
+        "invalidUvIndices": 0,
+        "invalidSourceVertexIds": 0,
+        "sourceTopologyPreserved": true,
+        "topology": {
+          "boundaryEdges": 16,
+          "nonManifoldEdges": 0,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0
+        }
+      },
+      "glbAudit": [
+        {
+          "name": "male_body_LOD0",
+          "vertices": 14517,
+          "triangles": 26756,
+          "sourceVertices": 13380,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.06648464415105998,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 26756,
+            "triangles": 26756,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_eyes_LOD0",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00003729217709688174,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_body_LOD1",
+          "vertices": 6876,
+          "triangles": 12828,
+          "sourceVertices": 6416,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.0661847606178061,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 12828,
+            "triangles": 12828,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_eyes_LOD1",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00003729217709688174,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_body_LOD2",
+          "vertices": 3463,
+          "triangles": 6328,
+          "sourceVertices": 3166,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.06468302528508812,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 6328,
+            "triangles": 6328,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_eyes_LOD2",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00003729217709688174,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_body_LOD3",
+          "vertices": 1681,
+          "triangles": 3028,
+          "sourceVertices": 1516,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.062098638066590876,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 3028,
+            "triangles": 3028,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "male_eyes_LOD3",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00003729217709688174,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        }
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 6,
+        "infos": 5,
+        "messages": [
+          {
+            "code": "UNSUPPORTED_EXTENSION",
+            "message": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'.",
+            "severity": 2,
+            "pointer": "/extensionsUsed/0"
+          },
+          {
+            "code": "UNSUPPORTED_EXTENSION",
+            "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_texture_basisu'.",
+            "severity": 2,
+            "pointer": "/extensionsUsed/2"
+          },
+          {
+            "code": "VALUE_NOT_IN_LIST",
+            "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+            "severity": 1,
+            "pointer": "/images/0/mimeType"
+          },
+          {
+            "code": "VALUE_NOT_IN_LIST",
+            "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+            "severity": 1,
+            "pointer": "/images/1/mimeType"
+          },
+          {
+            "code": "VALUE_NOT_IN_LIST",
+            "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+            "severity": 1,
+            "pointer": "/images/2/mimeType"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/images/0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/images/1"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/images/2"
+          },
+          {
+            "code": "IMAGE_UNRECOGNIZED_FORMAT",
+            "message": "Image format not recognized.",
+            "severity": 1,
+            "pointer": "/images/0"
+          },
+          {
+            "code": "IMAGE_UNRECOGNIZED_FORMAT",
+            "message": "Image format not recognized.",
+            "severity": 1,
+            "pointer": "/images/1"
+          },
+          {
+            "code": "IMAGE_UNRECOGNIZED_FORMAT",
+            "message": "Image format not recognized.",
+            "severity": 1,
+            "pointer": "/images/2"
+          }
+        ]
+      },
+      "textures": {
+        "skin_male.ktx2": {
+          "source": "young_caucasian_male_diffuse.png",
+          "bytes": 155059,
+          "format": "KTX2 ETC1S",
+          "resolution": "1024x1024",
+          "colorSpace": "sRGB",
+          "reused": true
+        },
+        "skin_female.ktx2": {
+          "source": "young_caucasian_female_diffuse.png",
+          "bytes": 176226,
+          "format": "KTX2 ETC1S",
+          "resolution": "1024x1024",
+          "colorSpace": "sRGB",
+          "reused": true
+        },
+        "normal_male.ktx2": {
+          "source": "Aksel_Skin_NRM.png",
+          "bytes": 869981,
+          "format": "KTX2 UASTC",
+          "resolution": "1024x1024",
+          "colorSpace": "linear",
+          "reused": true
+        },
+        "normal_female.ktx2": {
+          "source": "orkMeshNORMAL.png",
+          "bytes": 875742,
+          "format": "KTX2 UASTC",
+          "resolution": "1024x1024",
+          "colorSpace": "linear",
+          "reused": true
+        },
+        "eye_brown.ktx2": {
+          "source": "brown_eye.png",
+          "bytes": 761862,
+          "format": "KTX2 UASTC",
+          "resolution": "1024x1024",
+          "colorSpace": "sRGB",
+          "reused": true
+        }
+      }
+    },
+    {
+      "variant": "female",
+      "label": "Feminino",
+      "model": "assets/humans/models/female.glb",
+      "bytes": 2498568,
+      "groundOffsetY": 0.8187500000000001,
+      "lods": [
+        {
+          "lod": 0,
+          "name": "LOD0",
+          "targetTriangles": 26756,
+          "bodyVertices": 14517,
+          "bodyTriangles": 26756,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 26928,
+          "sourceVertices": 13380,
+          "protectedVertices": 0,
+          "simplification": null,
+          "sourceAudit": {
+            "sourceVertices": 13380,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.04967211362792735,
+            "topology": {
+              "faces": 13378,
+              "triangles": 26756,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.04967211362792735,
+          "topology": {
+            "faces": 13378,
+            "triangles": 26756,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "lod": 1,
+          "name": "LOD1",
+          "targetTriangles": 13000,
+          "bodyVertices": 6880,
+          "bodyTriangles": 12828,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 13000,
+          "sourceVertices": 6416,
+          "protectedVertices": 1684,
+          "simplification": {
+            "collapses": 6964,
+            "protectedVertices": 1684
+          },
+          "sourceAudit": {
+            "sourceVertices": 6416,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.04945829971068324,
+            "topology": {
+              "faces": 12828,
+              "triangles": 12828,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.04945829971068324,
+          "topology": {
+            "faces": 12828,
+            "triangles": 12828,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "lod": 2,
+          "name": "LOD2",
+          "targetTriangles": 6500,
+          "bodyVertices": 3443,
+          "bodyTriangles": 6328,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 6500,
+          "sourceVertices": 3166,
+          "protectedVertices": 578,
+          "simplification": {
+            "collapses": 10214,
+            "protectedVertices": 578
+          },
+          "sourceAudit": {
+            "sourceVertices": 3166,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.04809910257072026,
+            "topology": {
+              "faces": 6328,
+              "triangles": 6328,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.04809910257072026,
+          "topology": {
+            "faces": 6328,
+            "triangles": 6328,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "lod": 3,
+          "name": "LOD3",
+          "targetTriangles": 3200,
+          "bodyVertices": 1674,
+          "bodyTriangles": 3028,
+          "eyeVertices": 96,
+          "eyeTriangles": 172,
+          "totalTriangles": 3200,
+          "sourceVertices": 1516,
+          "protectedVertices": 125,
+          "simplification": {
+            "collapses": 11864,
+            "protectedVertices": 125
+          },
+          "sourceAudit": {
+            "sourceVertices": 1516,
+            "sourceIdSubsetOfLod0": true,
+            "invalidSourceIds": 0,
+            "invalidUvAssociations": 0,
+            "nonFinitePositions": 0,
+            "signedVolume": 0.04583604940498544,
+            "topology": {
+              "faces": 3028,
+              "triangles": 3028,
+              "degenerateFaces": 0,
+              "duplicateFaces": 0,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0
+            }
+          },
+          "volume": 0.04583604940498544,
+          "topology": {
+            "faces": 3028,
+            "triangles": 3028,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        }
+      ],
+      "targets": [
+        {
+          "file": "macrodetails/caucasian-female-young.target",
+          "weight": 1,
+          "vertices": 19150,
+          "required": false
+        },
+        {
+          "file": "macrodetails/universal-female-young-minmuscle-averageweight.target",
+          "weight": 0.09999999999999998,
+          "vertices": 5152,
+          "required": false
+        },
+        {
+          "file": "macrodetails/universal-female-young-averagemuscle-averageweight.target",
+          "weight": 0.9,
+          "vertices": 0,
+          "required": false
+        },
+        {
+          "file": "macrodetails/proportions/female-young-minmuscle-averageweight-idealproportions.target",
+          "weight": 0.03,
+          "vertices": 19058,
+          "required": false
+        },
+        {
+          "file": "macrodetails/proportions/female-young-averagemuscle-averageweight-idealproportions.target",
+          "weight": 0.2700000000000001,
+          "vertices": 19058,
+          "required": false
+        },
+        {
+          "file": "breast/female-young-minmuscle-averageweight-averagecup-maxfirmness.target",
+          "weight": 0.0070000000000000045,
+          "vertices": 284,
+          "required": false
+        },
+        {
+          "file": "breast/female-young-minmuscle-averageweight-maxcup-averagefirmness.target",
+          "weight": 0.026999999999999996,
+          "vertices": 700,
+          "required": false
+        },
+        {
+          "file": "breast/female-young-minmuscle-averageweight-maxcup-maxfirmness.target",
+          "weight": 0.0030000000000000027,
+          "vertices": 702,
+          "required": false
+        },
+        {
+          "file": "breast/female-young-averagemuscle-averageweight-averagecup-maxfirmness.target",
+          "weight": 0.06300000000000006,
+          "vertices": 280,
+          "required": false
+        },
+        {
+          "file": "breast/female-young-averagemuscle-averageweight-maxcup-averagefirmness.target",
+          "weight": 0.24300000000000005,
+          "vertices": 700,
+          "required": false
+        },
+        {
+          "file": "breast/female-young-averagemuscle-averageweight-maxcup-maxfirmness.target",
+          "weight": 0.02700000000000003,
+          "vertices": 702,
+          "required": false
+        },
+        {
+          "file": "chin/chin-bones-decr.target",
+          "weight": 0.12,
+          "vertices": 178,
+          "required": true
+        },
+        {
+          "file": "nose/nose-scale-horiz-decr.target",
+          "weight": 0.08,
+          "vertices": 312,
+          "required": true
+        },
+        {
+          "file": "mouth/mouth-lowerlip-volume-incr.target",
+          "weight": 0.1,
+          "vertices": 130,
+          "required": true
+        },
+        {
+          "file": "bodyshapes/bodyshapes-elvs-fem-neat-hourglass.target",
+          "weight": 0.15,
+          "vertices": 3977,
+          "required": true
+        }
+      ],
+      "skippedTargets": [
+        {
+          "file": "macrodetails/height/female-young-minmuscle-averageweight-averageheight.target",
+          "weight": 0.09999999999999998,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/height/female-young-averagemuscle-averageweight-averageheight.target",
+          "weight": 0.9,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/proportions/female-young-minmuscle-averageweight-regularproportions.target",
+          "weight": 0.06999999999999998,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "macrodetails/proportions/female-young-averagemuscle-averageweight-regularproportions.target",
+          "weight": 0.63,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "breast/female-young-minmuscle-averageweight-averagecup-averagefirmness.target",
+          "weight": 0.06299999999999997,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        },
+        {
+          "file": "breast/female-young-averagemuscle-averageweight-averagecup-averagefirmness.target",
+          "weight": 0.567,
+          "required": false,
+          "reason": "absent optional CC0 target; MakeHuman no-op"
+        }
+      ],
+      "eyeAudit": {
+        "source": "native MakeHuman low-poly OBJ + .mhclo proxy",
+        "vertices": 96,
+        "quads": 86,
+        "bindings": 96,
+        "sides": {
+          "L": 48,
+          "R": 48
+        },
+        "uv": {
+          "L": {
+            "u": [
+              0.4358,
+              0.9649
+            ],
+            "v": [
+              0.4362,
+              0.9716
+            ]
+          },
+          "R": {
+            "u": [
+              0.0276,
+              0.5566
+            ],
+            "v": [
+              0.0327,
+              0.5681
+            ]
+          }
+        },
+        "positionsFinite": true,
+        "invalidUvIndices": 0,
+        "invalidSourceVertexIds": 0,
+        "sourceTopologyPreserved": true,
+        "topology": {
+          "boundaryEdges": 16,
+          "nonManifoldEdges": 0,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0
+        }
+      },
+      "glbAudit": [
+        {
+          "name": "female_body_LOD0",
+          "vertices": 14517,
+          "triangles": 26756,
+          "sourceVertices": 13380,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.0496721137868663,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 26756,
+            "triangles": 26756,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_eyes_LOD0",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00005391491200513237,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_body_LOD1",
+          "vertices": 6880,
+          "triangles": 12828,
+          "sourceVertices": 6416,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.04945829984760237,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 12828,
+            "triangles": 12828,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_eyes_LOD1",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00005391491200513237,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_body_LOD2",
+          "vertices": 3443,
+          "triangles": 6328,
+          "sourceVertices": 3166,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.04809910271665251,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 6328,
+            "triangles": 6328,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_eyes_LOD2",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00005391491200513237,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_body_LOD3",
+          "vertices": 1674,
+          "triangles": 3028,
+          "sourceVertices": 1516,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.045836049876734064,
+          "hasTangents": true,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 3028,
+            "triangles": 3028,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 0,
+            "nonManifoldEdges": 0
+          }
+        },
+        {
+          "name": "female_eyes_LOD3",
+          "vertices": 96,
+          "triangles": 172,
+          "sourceVertices": 96,
+          "invalidSourceIds": 0,
+          "invalidIndices": 0,
+          "invalidUv": 0,
+          "invalidUvRange": 0,
+          "invalidNormals": 0,
+          "invalidTangents": 0,
+          "signedVolume": 0.00005391491200513237,
+          "hasTangents": false,
+          "sourceMap": {
+            "sourceIdMismatches": 0,
+            "maxPositionError": 0,
+            "maxUvError": 0,
+            "exactSourceIds": true,
+            "withinQuantizationTolerance": true
+          },
+          "topology": {
+            "faces": 172,
+            "triangles": 172,
+            "degenerateFaces": 0,
+            "duplicateFaces": 0,
+            "boundaryEdges": 16,
+            "nonManifoldEdges": 0
+          }
+        }
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 6,
+        "infos": 5,
+        "messages": [
+          {
+            "code": "UNSUPPORTED_EXTENSION",
+            "message": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'.",
+            "severity": 2,
+            "pointer": "/extensionsUsed/0"
+          },
+          {
+            "code": "UNSUPPORTED_EXTENSION",
+            "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_texture_basisu'.",
+            "severity": 2,
+            "pointer": "/extensionsUsed/2"
+          },
+          {
+            "code": "VALUE_NOT_IN_LIST",
+            "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+            "severity": 1,
+            "pointer": "/images/0/mimeType"
+          },
+          {
+            "code": "VALUE_NOT_IN_LIST",
+            "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+            "severity": 1,
+            "pointer": "/images/1/mimeType"
+          },
+          {
+            "code": "VALUE_NOT_IN_LIST",
+            "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+            "severity": 1,
+            "pointer": "/images/2/mimeType"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/images/0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/images/1"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/images/2"
+          },
+          {
+            "code": "IMAGE_UNRECOGNIZED_FORMAT",
+            "message": "Image format not recognized.",
+            "severity": 1,
+            "pointer": "/images/0"
+          },
+          {
+            "code": "IMAGE_UNRECOGNIZED_FORMAT",
+            "message": "Image format not recognized.",
+            "severity": 1,
+            "pointer": "/images/1"
+          },
+          {
+            "code": "IMAGE_UNRECOGNIZED_FORMAT",
+            "message": "Image format not recognized.",
+            "severity": 1,
+            "pointer": "/images/2"
+          }
+        ]
+      },
+      "textures": {
+        "skin_male.ktx2": {
+          "source": "young_caucasian_male_diffuse.png",
+          "bytes": 155059,
+          "format": "KTX2 ETC1S",
+          "resolution": "1024x1024",
+          "colorSpace": "sRGB",
+          "reused": true
+        },
+        "skin_female.ktx2": {
+          "source": "young_caucasian_female_diffuse.png",
+          "bytes": 176226,
+          "format": "KTX2 ETC1S",
+          "resolution": "1024x1024",
+          "colorSpace": "sRGB",
+          "reused": true
+        },
+        "normal_male.ktx2": {
+          "source": "Aksel_Skin_NRM.png",
+          "bytes": 869981,
+          "format": "KTX2 UASTC",
+          "resolution": "1024x1024",
+          "colorSpace": "linear",
+          "reused": true
+        },
+        "normal_female.ktx2": {
+          "source": "orkMeshNORMAL.png",
+          "bytes": 875742,
+          "format": "KTX2 UASTC",
+          "resolution": "1024x1024",
+          "colorSpace": "linear",
+          "reused": true
+        },
+        "eye_brown.ktx2": {
+          "source": "brown_eye.png",
+          "bytes": 761862,
+          "format": "KTX2 UASTC",
+          "resolution": "1024x1024",
+          "colorSpace": "sRGB",
+          "reused": true
+        }
+      }
+    }
+  ]
+}
